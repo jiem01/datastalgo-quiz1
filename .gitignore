@@ -5,6 +5,9 @@
 /.pnp
 .pnp.js
 
+# python venv
+venv/
+
 # testing
 /coverage
 
